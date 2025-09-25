@@ -1,0 +1,19 @@
+a=int(input("a"))
+b=int(input("b"))
+if a==b:
+    LCM=a#b
+    HCF=a#b
+else:
+    if a>b:
+        mini=b      # mini=min(a,b)
+        maxi=a      # maxi=max(a,b)
+    else:
+        mini=a
+        maxi=b
+    for i in range(mini,0,-1):
+        if (mini%i==0) and (maxi%i==0):
+            HCF=i
+            break
+    LCM=(a*b)//HCF
+print("LCM:",LCM)
+print("HCF:",HCF)
